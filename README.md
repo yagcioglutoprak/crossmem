@@ -8,6 +8,18 @@ One memory for Claude Code and Codex.
 
 ![Claude Code saves a memory, Codex answers from it and saves its own, then Claude Code recalls the one Codex saved](docs/demo.gif)
 
+Install and set up in one line:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/yagcioglutoprak/crossmem/main/install.sh | sh
+```
+
+Or with Homebrew:
+
+```sh
+brew install yagcioglutoprak/tap/crossmem && crossmem init
+```
+
 Claude Code keeps notes about you and your projects: how you want commits written, which server not to touch, what was decided last week. Codex knows none of it, so the same person gets a different assistant in each tool.
 
 crossmem connects Codex to the memory files Claude Code already has. Codex reads them at the start of every session and saves into the same folder. Nothing is copied.

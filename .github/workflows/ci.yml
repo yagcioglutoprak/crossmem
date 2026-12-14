@@ -16,6 +16,7 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version: stable
+          cache: false
       - name: gofmt
         run: test -z "$(gofmt -l .)"
       - run: go vet ./...

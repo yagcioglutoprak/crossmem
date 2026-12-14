@@ -10,6 +10,7 @@ import (
 	"os"
 	"os/exec"
 	"path/filepath"
+	"runtime/debug"
 	"strings"
 
 	"github.com/yagcioglutoprak/crossmem/internal/codex"
@@ -17,7 +18,14 @@ import (
 	"github.com/yagcioglutoprak/crossmem/internal/memory"
 )
 
-var version = "dev"
+// version is set by the release build. A plain "go install" has no such flag,
+// so the module version recorded in the binary is used instead.
+var version = func() string {
+	if info, ok := debug.ReadBuildInfo(); ok && info.Main.Version != "" && info.Main.Version != "(devel)" {
+		return strings.TrimPrefix(info.Main.Version, "v")
+	}
+	return "dev"
+}()
 
 const usage = `crossmem gives Claude Code and Codex one shared memory.
 

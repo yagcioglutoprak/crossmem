@@ -73,7 +73,12 @@ Done. Codex can use the shared memory from its next session.
 
 That is the whole setup. Start Codex in a project where Claude Code has memory and ask it something Claude Code knows.
 
-With Go, the same in two commands:
+With Homebrew or Go, the same in two commands:
+
+```sh
+brew install yagcioglutoprak/tap/crossmem
+crossmem init
+```
 
 ```sh
 go install github.com/yagcioglutoprak/crossmem@latest

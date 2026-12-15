@@ -2,6 +2,8 @@
 
 One memory for Claude Code and Codex.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yagcioglutoprak-crossmem-dc3ee148/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yagcioglutoprak-crossmem-dc3ee148)
+
 [![ci](https://github.com/yagcioglutoprak/crossmem/actions/workflows/ci.yml/badge.svg)](https://github.com/yagcioglutoprak/crossmem/actions/workflows/ci.yml)
 [![release](https://img.shields.io/github/v/release/yagcioglutoprak/crossmem)](https://github.com/yagcioglutoprak/crossmem/releases)
 [![license](https://img.shields.io/github/license/yagcioglutoprak/crossmem)](LICENSE)
